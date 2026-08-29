@@ -1,0 +1,6 @@
+{
+  "name": "Gia Sư Thông Thái Ngữ Văn 6 - VB 1",
+  "description": "Ứng dụng ôn tập và kiểm tra tương tác văn bản Bài học đường đời đầu tiên (Ngữ văn 6) với 15 câu hỏi phân hóa 3 cấp độ, âm thanh Web Audio và hiệu ứng pháo hoa sinh động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
